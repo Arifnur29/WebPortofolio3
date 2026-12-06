@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Mahasiswa</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #7a8fa6;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Header Utama */
+        header {
+            background-color: #232262;
+            color: white;
+            text-align: center;
+            padding: 12px 20px;
+            font-size: 1.1rem;
+            font-weight: bold;
+        }
+
+        /* Menu Navigasi */
+        nav {
+            background-color: #6a83a4;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: #232262;
+            text-decoration: none;
+            margin: 0 18px;
+            font-weight: bold;
+            font-size: 0.95rem;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Container / Card Profil Utama */
+        .wrapper {
+            padding: 20px;
+            flex: 1;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 4px;
+            padding: 30px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Judul Profil */
+        .profile-title {
+            text-align: center;
+            color: #232262;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        /* Avatar / Foto Profil */
+        .avatar-container {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid #232262;
+            background-color: #f0f0f0;
+        }
+
+        /* Informasi Header Mahasiswa */
+        .profile-header {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .profile-header h2 {
+            color: #232262;
+            font-size: 1.4rem;
+            margin-bottom: 5px;
+        }
+
+        .profile-header p {
+            color: #555;
+            font-size: 0.95rem;
+        }
+
+        .divider {
+            border: none;
+            border-top: 1px solid #333;
+            margin: 15px 0 20px 0;
+        }
+
+        /* Banner Biru Judul Bagian (Section Header) */
+        .section-header {
+            background-color: #6a83a4;
+            color: #1a1a4b;
+            text-align: center;
+            padding: 8px;
+            font-size: 1rem;
+            font-weight: bold;
+            margin-top: 15px;
+            margin-bottom: 15px;
+        }
+
+        <!--Detail Data Mahasiswa-->
+        .info-content {
+            text-align: center;
+            line-height: 1.6;
+            color: #333;
+            font-size: 0.95rem;
+        }
+
+        .info-content p {
+            margin-bottom: 4px;
+        }
+
+        /* Teks Tentang Saya */
+        .about-text {
+            text-align: center;
+            line-height: 1.5;
+            color: #333;
+            font-size: 0.95rem;
+            padding: 0 10px;
+        }
+
+        /* Daftar List Hobi & Keahlian (Rata Kiri) */
+        .list-container {
+            text-align: left;
+            padding-left: 25px;
+        }
+
+        .list-container ul {
+            list-style-type: disc;
+            line-height: 1.6;
+            color: #333;
+            font-size: 0.95rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #232262;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Atas -->
+    <header>
+        Informasi dan Pendaftaran Kegiatan Mahasiswa
+    </header>
+
+    <!-- Navigasi -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Profil</a>
+        <a href="#">Kegiatan</a>
+        <a href="#">Pendaftaran</a>
+    </nav>
+
+    <!-- Pembungkus Konten Utama -->
+    <div class="wrapper">
+        <div class="container">
+            <h1 class="profile-title">Profil Mahasiswa</h1>
+
+            <!-- Avatar -->
+            <div class="avatar-container">
+                <svg class="avatar" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="48" fill="#e0e0e0" />
+                    <circle cx="50" cy="40" r="18" fill="#1e60a3" />
+                    <path d="M 22 82 C 22 60, 78 60, 78 82 Z" fill="#1e60a3" />
+                </svg>
+            </div>
+
+            <!-- Nama & Prodi -->
+            <div class="profile-header">
+                <h2>AHMAD ARIF NURIMAN</h2>
+                <p>Mahasiswa Sistem Informasi</p>
+            </div>
+
+            <hr class="divider">
+
+            <!-- Section Data Mahasiswa -->
+            <div class="section-header">Data Mahasiswa</div>
+            <div class="info-content">
+                <p><strong>NIM:</strong> 241091700387</p>
+                <p><strong>Program Studi:</strong> Sistem Informasi</p>
+                <p><strong>Semester:</strong> 5</p>
+                <p><strong>Email:</strong> Arif@gmail.com</p>
+            </div>
+
+            <!-- Section Tentang Saya -->
+            <div class="section-header">Tentang Saya</div>
+            <p class="about-text">
+                Saya adalah mahasiswa Program Studi Sistem Informasi yang memiliki ketertarikan pada bidang teknologi informasi, desain website, dan pengembangan aplikasi berbasis web.
+            </p>
+
+            <!-- Section Hobi -->
+            <div class="section-header">Hobi</div>
+            <div class="list-container">
+                <ul>
+                    <li>Coding</li>
+                    <li>Membaca</li>
+                    <li>Fotografi</li>
+                    <li>Olahraga</li>
+                </ul>
+            </div>
+
+            <!-- Section Keahlian -->
+            <div class="section-header">Keahlian</div>
+            <div class="list-container">
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS Dasar</li>
+                    <li>Desain Web</li>
+                    <li>Database Dasar</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2026 Portal Kegiatan Mahasiswa
+    </footer>
+
+</body>
+</html>

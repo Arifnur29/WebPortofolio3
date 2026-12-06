@@ -1,0 +1,97 @@
+/* 1. Pengaturan Dasar Teks dan Warna Latar Belakang */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6; /* Warna latar belakang halaman (abu-abu muda lembut) */
+    color: #333333;
+}
+
+/* 2. Styling Header */
+header {
+    background-color: #1e3d59; /* Warna biru tua elegan */
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2rem;
+}
+
+header p {
+    margin-top: 8px;
+    color: #d1e8e2;
+    font-size: 1.1rem;
+}
+
+/* 3. Styling Menu Navigasi */
+nav {
+    background-color: #17b978; /* Warna hijau segar untuk menu */
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 12px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+/* Efek saat kursor diarahkan ke tombol menu */
+nav a:hover {
+    background-color: #078855;
+}
+
+/* 4. Styling Konten Utama (Kotak/Card) */
+main {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.kegiatan {
+    background-color: #ffffff; /* Kotak latar putih agar konten menonjol */
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); /* Efek bayangan halus */
+}
+
+.kegiatan h2 {
+    color: #1e3d59;
+    margin-top: 0;
+    border-bottom: 2px solid #17b978; /* Garis pemisah bawah judul */
+    padding-bottom: 8px;
+}
+
+.kegiatan p {
+    color: #555555;
+    line-height: 1.6;
+}
+
+/* 5. Styling Gambar agar Rapi & Responsif */
+.image-container img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-top: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+/* 6. Styling Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #e0e0e0;
+    color: #666666;
+    font-size: 0.9rem;
+    margin-top: 40px;
+}

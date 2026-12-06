@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio | Arif Nuriman</title>
+
+  <!-- Fonts & Bootstrap 5.3 CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <style>
+    :root {
+      --nb-bg: #fff9ed;
+      --nb-text: #171717;
+      --nb-muted: #454545;
+      --nb-yellow: #ffe45c;
+      --nb-blue: #8ecbff;
+      --nb-pink: #ff8cba;
+      --nb-border: 3px solid #171717;
+      --nb-shadow: 6px 6px 0 #171717;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      overflow-x: hidden;
+    }
+
+    section[id] {
+      scroll-margin-top: 72px;
+    }
+
+    /* Hero */
+    .hero-section {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0d6efd, #212529);
+      padding-top: 76px;
+      padding-bottom: 110px;
+      position: relative;
+    }
+
+    .wave-bottom {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      line-height: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .wave-bottom svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .section-underline {
+      width: 50px;
+      height: 4px;
+      background-color: #0d6efd;
+      border-radius: 999px;
+      margin: 8px auto 0;
+    }
+
+    /* Filter Buttons */
+    .filter-btn.active {
+      background-color: #0d6efd;
+      color: #fff;
+      border-color: #0d6efd;
+    }
+
+    /* Neobrutalism Pertemuan Grid */
+    .nb-wrapper {
+      padding: 28px;
+      border-radius: 12px;
+      background: var(--nb-bg) radial-gradient(#d8d0c1 1.2px, transparent 1.2px) 0 0 / 22px 22px;
+      border: var(--nb-border);
+      box-shadow: var(--nb-shadow);
+    }
+
+    .nb-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .nb-card {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 24px;
+      background: #ffffff;
+      color: var(--nb-text);
+      border: var(--nb-border);
+      border-radius: 8px;
+      box-shadow: var(--nb-shadow);
+      scroll-margin-top: 84px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .nb-card--yellow { background: #fff3b0; }
+    .nb-card--blue   { background: #e4f3ff; }
+    .nb-card--pink   { background: #ffe3ee; }
+
+    .nb-card:hover {
+      transform: translate(-3px, -3px);
+      box-shadow: 9px 9px 0 var(--nb-text);
+    }
+
+    .nb-card h3 {
+      font-family: "Poppins", sans-serif;
+      font-weight: 800;
+      font-size: 1.25rem;
+      margin: 0 0 8px;
+      padding-bottom: 6px;
+      border-bottom: 3px solid var(--nb-text);
+      color: var(--nb-text);
+    }
+
+    .nb-card p {
+      color: var(--nb-muted);
+      margin: 0 0 18px;
+      font-size: 0.95rem;
+    }
+
+    .nb-btn {
+      margin-top: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      font-family: "Poppins", sans-serif;
+      font-weight: 700;
+      font-size: 0.875rem;
+      color: var(--nb-text);
+      text-decoration: none;
+      background: var(--nb-yellow);
+      border: var(--nb-border);
+      border-radius: 5px;
+      box-shadow: 4px 4px 0 var(--nb-text);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+    }
+
+    .nb-btn::before {
+      content: "↗";
+      font-weight: 800;
+    }
+
+    .nb-btn:hover {
+      background: var(--nb-blue);
+      color: var(--nb-text);
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0 var(--nb-text);
+    }
+
+    .nb-btn:active {
+      background: var(--nb-pink);
+      transform: translate(4px, 4px);
+      box-shadow: none;
+    }
+
+    @media (max-width: 767.98px) {
+      .nb-wrapper {
+        padding: 18px;
+      }
+      .nb-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+    }
+  </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-offset="80" tabindex="0">
+
+  <!-- Navbar -->
+  <nav id="navbarNav" class="navbar navbar-expand-md navbar-dark fixed-top shadow-sm" style="background-color: #0d6efd;">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="#home">Arif Nuriman</a>
+      <ul class="navbar-nav ms-auto flex-row flex-wrap gap-2 gap-md-3">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- 1. Home / Beranda -->
+  <section id="home" class="hero-section d-flex align-items-center text-center text-white">
+    <div class="container">
+      <img src="img.arif.jpeg" alt="Foto Profil Arif Nuriman" class="rounded-circle mb-3 border border-3 border-white shadow object-fit-cover" width="150" height="150" />
+      <h1 class="display-5 fw-bold">Saya Arif Nuriman</h1>
+      <p class="lead">Mahasiswa Sistem Informasi | Web &amp; Mobile Developer</p>
+      <a href="#portfolio" class="btn btn-primary btn-lg mt-2">Lihat Karya Saya</a>
+    </div>
+
+    <div class="wave-bottom">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+        <path fill="#ffffff" fill-opacity="1" d="M0,160L24,181.3C48,203,96,245,144,224C192,203,240,117,288,106.7C336,96,384,160,432,202.7C480,245,528,267,576,272C624,277,672,267,720,250.7C768,235,816,213,864,176C912,139,960,85,1008,90.7C1056,96,1104,160,1152,202.7C1200,245,1248,267,1296,250.7C1344,235,1392,181,1416,154.7L1440,128L1440,320L1416,320C1392,320,1344,320,1296,320C1248,320,1200,320,1152,320C1104,320,1056,320,1008,320C960,320,912,320,864,320C816,320,768,320,720,320C672,320,624,320,576,320C528,320,480,320,432,320C384,320,336,320,288,320C240,320,192,320,144,320C96,320,48,320,24,320L0,320Z"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- 2. Tentang Saya -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold mb-0">Tentang Saya</h2>
+        <div class="section-underline"></div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <ul class="list-group mb-4">
+            <li class="list-group-item"><strong>Nama:</strong> Ahmad Arif Nuriman</li>
+            <li class="list-group-item"><strong>NIM:</strong> 241091700387</li>
+            <li class="list-group-item"><strong>Program Studi:</strong> Sistem Informasi</li>
+            <li class="list-group-item"><strong>Semester:</strong> 5</li>
+          </ul>
+          <p class="text-muted text-center mb-0">
+            Saya adalah mahasiswa Sistem Informasi yang antusias dalam pengembangan aplikasi web dan mobile.
+            Berpengalaman membangun antarmuka responsif menggunakan HTML, CSS, JavaScript, serta Flutter.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Skills -->
+  <section id="skills" class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold mb-0">Skills</h2>
+        <div class="section-underline"></div>
+      </div>
+      <div class="row g-3 text-center">
+        <div class="col-6 col-md-3"><div class="p-3 bg-white rounded shadow-sm fw-semibold">HTML5 &amp; CSS3</div></div>
+        <div class="col-6 col-md-3"><div class="p-3 bg-white rounded shadow-sm fw-semibold">JavaScript</div></div>
+        <div class="col-6 col-md-3"><div class="p-3 bg-white rounded shadow-sm fw-semibold">Bootstrap</div></div>
+        <div class="col-6 col-md-3"><div class="p-3 bg-white rounded shadow-sm fw-semibold">PHP &amp; MySQL</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Portfolio / Materi Pertemuan -->
+  <section id="portfolio" class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold mb-0">Portofolio</h2>
+        <div class="section-underline"></div>
+      </div>
+
+      <!-- Tombol Filter -->
+      <div class="d-flex justify-content-center flex-wrap gap-2 mb-4" id="filterButtons">
+        <button type="button" class="btn btn-outline-primary btn-sm filter-btn active" data-filter="all">Semua</button>
+        <button type="button" class="btn btn-outline-primary btn-sm filter-btn" data-filter="html">HTML</button>
+        <button type="button" class="btn btn-outline-primary btn-sm filter-btn" data-filter="css">CSS</button>
+        <button type="button" class="btn btn-outline-primary btn-sm filter-btn" data-filter="javascript">JavaScript</button>
+      </div>
+
+      <!-- Navigasi Cepat Pertemuan -->
+      <div class="d-flex flex-wrap justify-content-center gap-2 mb-4">
+        <a href="#p1" class="btn btn-light btn-sm border">P1</a>
+        <a href="#p2" class="btn btn-light btn-sm border">P2</a>
+        <a href="#p3" class="btn btn-light btn-sm border">P3</a>
+        <a href="#p4" class="btn btn-light btn-sm border">P4</a>
+        <a href="#p5" class="btn btn-light btn-sm border">P5</a>
+        <a href="#p6" class="btn btn-light btn-sm border">P6</a>
+        <a href="#p7" class="btn btn-light btn-sm border">P7</a>
+        <a href="#p8" class="btn btn-light btn-sm border">P8</a>
+        <a href="#p9" class="btn btn-light btn-sm border">P9</a>
+        <a href="#p10" class="btn btn-light btn-sm border">P10</a>
+        <a href="#p11" class="btn btn-light btn-sm border">P11</a>
+        <a href="#p12" class="btn btn-light btn-sm border">P12</a>
+        <a href="#p13" class="btn btn-light btn-sm border">P13</a>
+        <a href="#p14" class="btn btn-light btn-sm border">P14</a>
+        <a href="#p15" class="btn btn-light btn-sm border">P15</a>
+        <a href="#p16" class="btn btn-light btn-sm border">P16</a>
+      </div>
+
+      <!-- Grid Kartu Neobrutalism -->
+      <div class="nb-wrapper">
+        <main class="nb-grid" id="materiList">
+          <article id="p1" class="nb-card materi-card" data-category="html">
+            <h3>Pertemuan 1</h3>
+            <p>Materi pertemuan ke-1.</p>
+            <a href="pert1.html" class="nb-btn">Buka materi</a>
+          </article>
+
+          <article id="p2" class="nb-card nb-card--yellow materi-card" data-category="html">
+            <h3>Pertemuan 2</h3>
+            <p>Materi pertemuan ke-2.</p>
+            <a href="pert2.html" class="nb-btn">Buka materi</a>
+          </article>
+
+          <article id="p3" class="nb-card nb-card--blue materi-card" data-category="html">
+            <h3>Pertemuan 3</h3>
+            <p>Materi pertemuan ke-3 tentang pengaturan teks pada HTML.</p>
+            <a href="pert3.html" class="nb-btn">Buka materi</a>
+          </article>
+
+          <article id="p4" class="nb-card nb-card--pink materi-card" data-category="html">
+            <h3>Pertemuan 4</h3>
+            <p>Materi pertemuan ke-4 tentang list pada HTML.</p>
+            <a href="Pert4.html" class="nb-btn">Buka materi</a>
+          </article>
+
+          <article id="p5" class="nb-card materi-card" data-category="html">
+            <h3>Pertemuan 5</h3>
+            <p>Materi pertemuan ke-5 tentang link pada HTML.</p>
+            <a href="pert5.html" class="nb-btn">Buka materi</a>
+          </article>
+
+          <article id="p6" class="nb-card nb-card--yellow materi-card" data-category="html">
+            <h3>Pertemuan 6</h3>
+            <p>Materi pertemuan ke-6 tentang gambar dan video pada HTML.</p>
+            <a href="pert6.html" class="nb-btn">Buka materi</a>
+          </article>
+
+          <article id="p7" class="nb-card nb-card--blue materi-card" data-category="html css">
+            <h3>Pertemuan 7</h3>
+            <p>Materi pertemuan ke-7.</p>
+            <a href="pert7.html" class="nb-btn">Buka materi</a>
+          </article>
+
+          <article id="p8" class="nb-card nb-card--pink materi-card" data-category="html css">
+            <h3>Pertemuan 8</h3>
+            <p>Materi pertemuan ke-8.</p>
+            <a href="pert8.html/" class="nb-btn">Buka materi</a>
+          </article>
+
+          <article id="p9" class="nb-card materi-card" data-category="html css">
+            <h3>Pertemuan 9</h3>
+            <p>Materi pertemuan ke-9.</p>
+            <a href="pert9.html" class="nb-btn">Buka materi</a>
+          </article>
+
+          <article id="p10" class="nb-card nb-card--yellow materi-card" data-category="html css">
+            <h3>Pertemuan 10</h3>
+            <p>Materi pertemuan ke-10.</p>
+            <a href="pert10.html/index.html" class="nb-btn">Buka materi</a>
+          </article>
+
+          <article id="p11" class="nb-card nb-card--blue materi-card" data-category="html css">
+            <h3>Pertemuan 11</h3>
+            <p>Materi pertemuan ke-11.</p>
+            <a href="pert11.html" class="nb-btn">Buka materi</a>
+          </article>
+
+          <article id="p12" class="nb-card nb-card--pink materi-card" data-category="css">
+            <h3>Pertemuan 12</h3>
+            <p>Materi pertemuan ke-12.</p>
+            <a href="p12/" class="nb-btn">Buka materi</a>
+          </article>
+
+          <article id="p13" class="nb-card materi-card" data-category="css">
+            <h3>Pertemuan 13</h3>
+            <p>Materi pertemuan ke-13.</p>
+            <a href="p13/" class="nb-btn">Buka materi</a>
+          </article>
+
+          <article id="p14" class="nb-card nb-card--yellow materi-card" data-category="css javascript">
+            <h3>Pertemuan 14</h3>
+            <p>Materi pertemuan ke-14.</p>
+            <a href="p14/index.html" class="nb-btn">Buka materi</a>
+          </article>
+
+          <article id="p15" class="nb-card nb-card--blue materi-card" data-category="javascript">
+            <h3>Pertemuan 15</h3>
+            <p>Materi pertemuan ke-15.</p>
+            <a href="p15/script.js" class="nb-btn">Buka materi</a>
+          </article>
+
+          <article id="p16" class="nb-card nb-card--pink materi-card" data-category="javascript">
+            <h3>Pertemuan 16</h3>
+            <p>Materi pertemuan ke-16.</p>
+            <a href="p16/index.html" class="nb-btn">Buka materi</a>
+          </article>
+        </main>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Contact -->
+  <section id="contact" class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold mb-0">Contact</h2>
+        <div class="section-underline"></div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <form id="contactForm" class="bg-white p-4 rounded shadow-sm">
+            <div class="mb-3">
+              <label for="nama" class="form-label">Nama</label>
+              <input type="text" class="form-control" id="nama" required />
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" required />
+            </div>
+            <div class="mb-3">
+              <label for="pesan" class="form-label">Pesan</label>
+              <textarea class="form-control" id="pesan" rows="3" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Kirim Pesan</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">&copy; 2026 Ahmad Arif Nuriman.</p>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Filter Kategori Materi -->
+  <script>
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const materiCards = document.querySelectorAll(".materi-card");
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filterButtons.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        const filterValue = btn.getAttribute("data-filter");
+
+        materiCards.forEach((card) => {
+          const categories = card.getAttribute("data-category").split(" ");
+          const shouldShow = filterValue === "all" || categories.includes(filterValue);
+          card.classList.toggle("d-none", !shouldShow);
+        });
+      });
+    });
+  </script>
+
+  <!-- Form Kontak -->
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const nama = document.getElementById("nama").value.trim();
+      alert("Terima kasih, " + nama + "! Pesan Anda berhasil dikirim.");
+      this.reset();
+    });
+  </script>
+</body>
+</html>
